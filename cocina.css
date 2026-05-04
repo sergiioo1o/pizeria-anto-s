@@ -1,0 +1,256 @@
+.pantalla-cocina {
+  min-height: 100vh;
+}
+
+.pantalla-cocina .container {
+  max-width: 1440px;
+}
+
+.pantalla-cocina .lead {
+  color: rgba(248, 234, 216, 0.74);
+}
+
+.cocina-kpi {
+  min-height: 120px;
+  padding: 1.15rem 1.35rem;
+  border-radius: 16px;
+  border: 1px solid rgba(229, 138, 43, 0.18);
+  background: linear-gradient(180deg, rgba(33, 39, 44, 0.96), rgba(25, 30, 34, 0.98));
+  box-shadow: 0 18px 38px rgba(0, 0, 0, 0.2);
+}
+
+.cocina-kpi__label {
+  display: block;
+  font-size: 0.82rem;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: rgba(248, 234, 216, 0.6);
+}
+
+.cocina-kpi__value {
+  display: block;
+  margin-top: 0.35rem;
+  font-size: clamp(1.9rem, 4vw, 2.8rem);
+  line-height: 1;
+  color: #fff4e1;
+}
+
+.cocina-board {
+  padding-bottom: 2rem;
+}
+
+.kitchen-ticket {
+  border-radius: 22px;
+  border: 1px solid rgba(229, 138, 43, 0.18);
+  background: linear-gradient(180deg, rgba(38, 45, 50, 0.98), rgba(27, 33, 38, 0.99));
+  box-shadow: 0 24px 48px rgba(0, 0, 0, 0.22);
+  overflow: hidden;
+}
+
+.kitchen-ticket__header {
+  padding: 1.15rem 1.35rem;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 1rem;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+  background: rgba(255, 255, 255, 0.03);
+}
+
+.kitchen-ticket__mesa {
+  display: flex;
+  align-items: baseline;
+  gap: 0.75rem;
+}
+
+.kitchen-ticket__mesa-label {
+  font-size: 0.88rem;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: rgba(248, 234, 216, 0.58);
+}
+
+.kitchen-ticket__mesa-number {
+  font-size: clamp(2.2rem, 5vw, 3.4rem);
+  line-height: 1;
+  color: #fff4e1;
+}
+
+.kitchen-ticket__meta {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: flex-end;
+  align-items: center;
+  gap: 0.65rem;
+}
+
+.kitchen-ticket__chip {
+  min-height: 36px;
+  display: inline-flex;
+  align-items: center;
+  padding: 0.45rem 0.85rem;
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.07);
+  color: #fff4e1;
+  font-size: 0.9rem;
+  font-weight: 700;
+}
+
+.kitchen-ticket__chip--alert {
+  background: rgba(229, 138, 43, 0.18);
+  color: #ffcf8a;
+}
+
+.kitchen-ticket__age {
+  color: rgba(248, 234, 216, 0.78);
+  font-weight: 700;
+}
+
+.kitchen-ticket__items {
+  padding: 1.15rem;
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 0.9rem;
+}
+
+.ticket-item {
+  border-radius: 18px;
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  background: rgba(255, 255, 255, 0.03);
+  display: grid;
+  grid-template-columns: 132px minmax(0, 1fr);
+  overflow: hidden;
+  min-height: 166px;
+}
+
+.ticket-item__media {
+  background: rgba(0, 0, 0, 0.18);
+}
+
+.ticket-item__media img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.ticket-item__body {
+  padding: 0.95rem 1rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.9rem;
+}
+
+.ticket-item__top {
+  display: flex;
+  justify-content: space-between;
+  gap: 0.8rem;
+  align-items: flex-start;
+}
+
+.ticket-item__title {
+  margin: 0;
+  font-size: 1.2rem;
+  line-height: 1.15;
+  color: #fff8ef;
+}
+
+.ticket-item__size {
+  margin: 0.3rem 0 0;
+  color: rgba(248, 234, 216, 0.66);
+  text-transform: capitalize;
+}
+
+.ticket-item__time {
+  min-width: 68px;
+  padding: 0.4rem 0.65rem;
+  border-radius: 999px;
+  background: rgba(0, 0, 0, 0.26);
+  color: #ffd08a;
+  font-size: 0.88rem;
+  font-weight: 800;
+  text-align: center;
+}
+
+.ticket-item__actions {
+  margin-top: auto;
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 0.7rem;
+}
+
+.ticket-item__actions .btn {
+  min-height: 52px;
+  border-radius: 14px;
+  font-weight: 800;
+  font-size: 0.96rem;
+  box-shadow: none;
+  transform: none;
+}
+
+.ticket-item__actions .btn-success {
+  background: #3d7b54 !important;
+  border-color: #3d7b54 !important;
+  color: #fff !important;
+}
+
+.ticket-item__actions .btn-success:hover {
+  background: #4b8b62 !important;
+  border-color: #4b8b62 !important;
+}
+
+.ticket-item__actions .btn-outline-danger {
+  background: rgba(181, 75, 66, 0.08) !important;
+  border: 1px solid rgba(181, 75, 66, 0.56) !important;
+  color: #ffb8b1 !important;
+}
+
+.ticket-item__actions .btn-outline-danger:hover {
+  background: rgba(181, 75, 66, 0.18) !important;
+  border-color: rgba(181, 75, 66, 0.85) !important;
+  color: #ffe2de !important;
+}
+
+.pantalla-cocina .alert {
+  border-radius: 18px;
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  background: rgba(255, 255, 255, 0.04);
+  color: #fff4e1;
+}
+
+@media (max-width: 1199px) {
+  .kitchen-ticket__items {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 767px) {
+  .cocina-kpi {
+    min-height: 104px;
+  }
+
+  .kitchen-ticket__header {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .kitchen-ticket__meta {
+    justify-content: flex-start;
+  }
+
+  .kitchen-ticket__items {
+    padding: 0.95rem;
+  }
+
+  .ticket-item {
+    grid-template-columns: 1fr;
+  }
+
+  .ticket-item__media {
+    height: 170px;
+  }
+
+  .ticket-item__actions {
+    grid-template-columns: 1fr;
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "name": "Pizzeria Anto'S",
+  "short_name": "PizzaPOS",
+  "start_url": "./login.php",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#120e0f",
+  "theme_color": "#18354d",
+  "description": "Sistema de mesas, cocina, entregas y caja para pizzeria.",
+  "icons": [
+    {
+      "src": "img/app-icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

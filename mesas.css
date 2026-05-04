@@ -1,0 +1,123 @@
+/* Reset básico */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* Fondo general */
+body {
+  background-color: #fff8f0;
+  color: #4b3e2e;
+  text-align: center;
+  padding: 20px;
+  position: relative;
+}
+
+/* FONDO DE PIZZA DESDE HTML */
+
+.fondo{
+position:fixed;
+top:0;
+left:0;
+width:100%;
+height:100%;
+object-fit:cover;
+z-index:-2;
+}
+
+.overlay{
+position:fixed;
+top:0;
+left:0;
+width:100%;
+height:100%;
+background:rgba(0,0,0,0.65);
+z-index:-1;
+}
+
+/* Header */
+
+header h1 {
+  font-size: 2.5rem;
+  color: #ffffff;
+  margin-bottom: 5px;
+}
+
+header h2 {
+  font-size: 1.5rem;
+  color: #ffd9b3;
+  margin-bottom: 40px;
+  font-style: italic;
+}
+
+/* Contenedor de mesas */
+
+.mesas {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+  gap: 25px;
+  max-width: 1000px;
+  margin: 0 auto;
+}
+
+/* Cada mesa */
+
+.mesa {
+  background: #ffe5d4;
+  border: 2px solid #b33a0f;
+  border-radius: 15px;
+  overflow: hidden;
+  cursor: pointer;
+  transition: transform 0.3s, box-shadow 0.3s;
+  position:relative;
+}
+
+.mesa img {
+  width: 100%;
+  height: 150px;
+  object-fit: cover;
+}
+
+.mesa span {
+  display: block;
+  padding: 10px 0;
+  font-weight: bold;
+  color: #4b3e2e;
+  font-size: 1.1rem;
+}
+
+/* Efectos al pasar el mouse */
+
+.mesa:hover {
+  transform: scale(1.05);
+  box-shadow: 0 10px 20px rgba(0,0,0,0.4);
+}
+
+/* INDICADOR DE ESTADO DE MESA */
+
+.estado{
+position:absolute;
+top:10px;
+right:10px;
+width:18px;
+height:18px;
+border-radius:50%;
+border:2px solid white;
+}
+
+/* mesa libre */
+.libre{
+background:#00c853;
+}
+
+/* pedido en proceso */
+.proceso{
+background:#ffd600;
+}
+
+/* pedido listo */
+.listo{
+background:#ff1744;
+}

@@ -1,0 +1,63 @@
+body{
+font-family: Arial;
+background:#f4f4f4;
+margin:0;
+}
+
+header{
+background:#8B0000;
+color:white;
+text-align:center;
+padding:20px;
+}
+
+.menu{
+padding:20px;
+}
+
+.pizza{
+background:white;
+padding:15px;
+margin-bottom:15px;
+border-radius:10px;
+box-shadow:0 4px 10px rgba(0,0,0,0.1);
+}
+
+.pizza h3{
+margin:0;
+}
+
+button{
+margin:5px;
+padding:8px 15px;
+border:none;
+border-radius:5px;
+cursor:pointer;
+background:#d62828;
+color:white;
+}
+
+button:hover{
+background:#a4161a;
+}
+
+.pedidos{
+padding:20px;
+background:white;
+margin:20px;
+border-radius:10px;
+box-shadow:0 4px 10px rgba(0,0,0,0.1);
+}
+
+.pedido{
+padding:10px;
+border-bottom:1px solid #ddd;
+}
+
+.cocina{
+background:#ff8800;
+}
+
+.pagar{
+background:#2a9d8f;
+}

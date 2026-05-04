@@ -1,0 +1,82 @@
+.pantalla-ventas {
+  min-height: 100vh;
+}
+
+.pantalla-ventas .container {
+  max-width: 1280px;
+}
+
+#listaVentas {
+  display: grid;
+  gap: 1rem;
+}
+
+#listaVentas > .list-group-item {
+  border: 1px solid rgba(24, 53, 77, 0.08);
+  border-radius: 18px !important;
+  padding: 1.1rem 1.2rem;
+  background: #ffffff;
+}
+
+#listaVentas > .list-group-item .fw-bold {
+  font-size: 1.15rem;
+  color: #16354d;
+}
+
+#listaVentas > .list-group-item .text-muted {
+  color: rgba(36, 55, 70, 0.62) !important;
+}
+
+#listaVentas .list-unstyled {
+  display: grid;
+  gap: 0.55rem;
+}
+
+#listaVentas .list-unstyled li {
+  margin: 0;
+  padding: 0.72rem 0.85rem;
+  border-radius: 12px;
+  background: rgba(24, 53, 77, 0.04);
+  color: #243746;
+}
+
+#listaVentas .list-unstyled li span:last-child {
+  font-weight: 700;
+  color: #2f7f72;
+}
+
+#listaVentas .badge.bg-secondary {
+  min-width: 88px;
+  justify-content: center;
+  padding: 0.55rem 0.85rem;
+  border-radius: 999px;
+  font-size: 0.8rem;
+  letter-spacing: 0.05em;
+}
+
+.venta-link {
+  color: #1f5f8b;
+  font-weight: 700;
+  text-decoration: none;
+}
+
+.venta-link:hover {
+  text-decoration: underline;
+}
+
+#resumenVentasConteo,
+#resumenVentasTotal,
+#resumenVentasUltima {
+  border-radius: 16px;
+  background: rgba(255, 255, 255, 0.9);
+}
+
+@media (max-width: 767px) {
+  #listaVentas > .list-group-item {
+    padding: 1rem;
+  }
+
+  #listaVentas > .list-group-item > div {
+    flex-direction: column;
+  }
+}
